@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blueprint of Us</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Arial", sans-serif;
+            background-color: #9eb9da;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            width: 420px;
+            text-align: center;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 25px rgba(0,0,0,0.4);
+        }
+
+        img {
+            width: 180px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 3px solid white;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin: 6px 0;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .approve {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        .approve:hover {
+            background-color: #ff1e4d;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Project Proposal 🏗️</h1>
+
+        <img src="happy-cat.gif" alt="Future Valentine">
+
+        <p><strong>Client:</strong> You</p>
+        <p><strong>Project:</strong> Valentine's Date 2026</p>
+        <p><strong>Status:</strong> Structural Feelings Confirmed ❤️</p>
+
+        <p style="margin-top:20px;">
+            Every great structure starts with a strong foundation.
+            I was hoping we could design something special together.
+        </p>
+
+        <button class="yes" onclick="approved()">cge tbi 💕</button>
+        <button class="analyze" onclick="approved()">cge tbi but cuter 💘</button>
+    </div>
+
+    <script>
+        function approved() {
+            document.body.innerHTML = `
+                <div style="text-align:center; color:white;">
+                    <h1>Permit Approved! 🎉</h1>
+                    <p>Yahoooo!!!!.</p>
+                    <p>Good decision ka jan bhiee</p>
+                    <img src="https://tenor.com/view/happy-cat-gif-10804346947536782797">
+                </div>
+            `;
+            
+        }
+    </script>
+
+</body>
+</html>
